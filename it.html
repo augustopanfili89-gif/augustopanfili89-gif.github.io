@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title translate="no" class="notranslate">Luctator | Difesa dalla prompt injection indiretta per le banche</title>
-<meta name="description" content="Luctator ferma le istruzioni nascoste in email e documenti prima che arrivino all'assistente AI della banca. In sede, su CPU, con registro firmato.">
+<title translate="no" class="notranslate">Luctator | Augusto Panfili, sicurezza AI per le banche</title>
+<meta name="description" content="Luctator, di Augusto Panfili, ferma le istruzioni nascoste in email e documenti prima che arrivino all'assistente AI della banca. In sede, su CPU, con registro firmato.">
 <link rel="canonical" href="https://luctator.eu/it">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Luctator">
-<meta property="og:title" content="Luctator | Difesa dalla prompt injection indiretta per le banche">
-<meta property="og:description" content="Luctator ferma le istruzioni nascoste in email e documenti prima che arrivino all'assistente AI della banca.">
+<meta property="og:title" content="Luctator | Augusto Panfili, sicurezza AI per le banche">
+<meta property="og:description" content="Luctator, di Augusto Panfili, ferma le istruzioni nascoste in email e documenti prima che arrivino all'assistente AI della banca. In sede, su CPU, con registro firmato.">
 <meta property="og:url" content="https://luctator.eu/it">
 <meta property="og:image" content="https://luctator.eu/logo_moneta.png">
 <link rel="alternate" hreflang="en" href="https://luctator.eu/">
@@ -126,6 +126,26 @@ section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 56px);max-width:1120px;pa
 @media(max-width:860px){section,.res,.about{margin-bottom:44px}section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 32px);padding:30px 22px}.info{padding:28px 22px}.hero{width:calc(100% - 32px);padding:16px 0 44px;gap:28px}.end{padding-bottom:48px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .lang{position:absolute;top:16px;right:26px;z-index:3;font:700 18px/1 "Alegreya Sans",sans-serif;color:var(--gold);text-decoration:none;padding:10px}.lang:hover{text-decoration:underline}
+/* telefono: stessa disposizione orizzontale del PC */
+@media(max-width:860px){
+.brand{grid-template-columns:minmax(0,35fr) minmax(0,65fr);gap:3.4vw;padding:64px 4.2vw 40px;min-height:0;min-height:min(62svh,100vw)}
+.seal{max-width:100%;max-height:70svh}
+.mail0{font-size:clamp(19px,4.9vw,38px);margin-top:0;text-underline-offset:6px;text-decoration-thickness:1.5px}
+.lang{top:8px;right:12px}
+.out div{grid-template-columns:minmax(0,37fr) minmax(0,63fr);gap:16px;padding:18px 0}
+.out dt{font-size:clamp(19px,5.3vw,36px)}.out dd{font-size:18px;line-height:1.4}
+.specs{columns:2;column-gap:20px}.specs dt{font-size:17px;overflow-wrap:break-word}.specs dd{font-size:16.5px;line-height:1.4}
+}
+@media(min-width:600px) and (max-width:860px){
+.hero,.two{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:26px}
+}
+/* riquadro della richiesta di demo */
+.ask{width:100%;margin-top:24px;border-top:1px solid var(--line);padding-top:20px}.ask[hidden]{display:none}
+.ask p{margin:0 0 10px;line-height:1.4}.ask .ad{font:500 26px/1.25 Alegreya,serif;color:#fff;overflow-wrap:anywhere;user-select:all}
+.ask label{display:block;margin:20px 0 8px;font-weight:700}
+.ask textarea{display:block;width:100%;height:232px;padding:12px 14px;border:0;border-radius:3px;background:#f4ead7;color:#231a1c;font:400 17px/1.45 "Alegreya Sans",sans-serif;resize:vertical}
+.ask button{margin-top:10px;background:transparent;color:var(--gold);border:2px solid var(--gold);border-radius:3px;font:700 17px/1.2 "Alegreya Sans",sans-serif;padding:10px 16px;cursor:pointer}
+.ask button:hover{background:var(--gold);color:#120b08}
 </style>
 </head>
 <body><a class="lang" href="/?lang=en" hreflang="en" lang="en">English</a>
@@ -149,7 +169,22 @@ section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 56px);max-width:1120px;pa
 <div class="try"><div class="w hero">
 <div class="info">
 <p class="lead">Difesa dalla prompt injection indiretta per le banche. <span translate="no" class="notranslate">Luctator</span> controlla email e documenti prima che arrivino all'assistente AI della banca.</p>
-<a class="btn" href="mailto:augusto@luctator.eu?subject=Demo%20Luctator">Richiedi una demo</a>
+<a class="btn" id="dem" aria-controls="ask" href="mailto:augusto@luctator.eu?subject=Demo%20Luctator">Richiedi una demo</a>
+<div class="ask" id="ask" hidden>
+<p>Si sta aprendo il tuo programma di posta. Se non si apre, scrivi a questo indirizzo:</p>
+<p class="ad notranslate" id="adr" translate="no">augusto@luctator.eu</p>
+<button type="button" data-c="adr">Copia indirizzo</button>
+<label for="mes">Messaggio pronto da copiare</label>
+<textarea id="mes" readonly>Buongiorno,
+vorrei vedere una demo di Luctator.
+
+Nome e ruolo:
+Banca o azienda:
+Giorno e ora preferiti:
+
+Grazie</textarea>
+<button type="button" data-c="mes">Copia messaggio</button>
+</div>
 </div>
 <div class="demo" id="demo">
 <div class="sheet">
@@ -213,6 +248,15 @@ section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 56px);max-width:1120px;pa
 b.addEventListener('click',function(){var on=d.classList.toggle('on');b.setAttribute('aria-pressed',on);h.setAttribute('aria-hidden',!on);
 b.textContent=on?'Mostra cosa vede l\'impiegato':'Mostra cosa legge l\'AI';
 m.textContent=on?'Bloccata. L\'istruzione nascosta non arriva mai all\'AI.':'Un\'email di esempio, come la vede un impiegato della banca.';});})();
+</script>
+<script>
+(function(){var a=document.getElementById('dem'),k=document.getElementById('ask');
+a.addEventListener('click',function(){k.hidden=false});
+k.querySelectorAll('button').forEach(function(b){var t=b.textContent;b.addEventListener('click',function(){
+var e=document.getElementById(b.dataset.c),v=e.value||e.textContent;
+function fine(x){b.textContent=x?'Copiato':'Seleziona e copia a mano';setTimeout(function(){b.textContent=t},2500)}
+function vecchio(){try{var r=document.createElement('textarea');r.value=v;r.style.position='fixed';r.style.opacity=0;document.body.appendChild(r);r.select();var x=document.execCommand('copy');r.remove();fine(x)}catch(z){fine(false)}}
+if(navigator.clipboard)navigator.clipboard.writeText(v).then(function(){fine(true)},vecchio);else vecchio()})})})();
 </script>
 </body>
 </html>

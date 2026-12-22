@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title translate="no" class="notranslate">Luctator | Indirect prompt injection defence for banks</title>
-<meta name="description" content="Luctator stops instructions hidden in emails and documents before they reach a bank's AI assistant. On-premise, on CPU, with a signed audit trail.">
+<title translate="no" class="notranslate">Luctator | Augusto Panfili, AI security for banks</title>
+<meta name="description" content="Luctator, by Augusto Panfili, stops instructions hidden in emails and documents before they reach a bank's AI assistant. On-premise, on CPU, with a signed audit trail.">
 <link rel="canonical" href="https://luctator.eu/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Luctator">
-<meta property="og:title" content="Luctator | Indirect prompt injection defence for banks">
-<meta property="og:description" content="Luctator stops instructions hidden in emails and documents before they reach a bank's AI assistant.">
+<meta property="og:title" content="Luctator | Augusto Panfili, AI security for banks">
+<meta property="og:description" content="Luctator, by Augusto Panfili, stops instructions hidden in emails and documents before they reach a bank's AI assistant. On-premise, on CPU, with a signed audit trail.">
 <meta property="og:url" content="https://luctator.eu/">
 <meta property="og:image" content="https://luctator.eu/logo_moneta.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Luctator", "alternateName": ["Luctator AI Security", "luctator.eu"], "url": "https://luctator.eu/"}, {"@type": "Person", "name": "Augusto Panfili", "jobTitle": "AI security researcher", "url": "https://luctator.eu/", "email": "mailto:augusto@luctator.eu", "homeLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Amaseno", "addressRegion": "Frosinone", "addressCountry": "IT"}}, "sameAs": ["https://www.linkedin.com/in/augusto-panfili-9a523925a", "https://www.f6s.com/augusto-panfili"]}]}</script>
@@ -129,6 +129,26 @@ section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 56px);max-width:1120px;pa
 @media(max-width:860px){section,.res,.about{margin-bottom:44px}section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 32px);padding:30px 22px}.info{padding:28px 22px}.hero{width:calc(100% - 32px);padding:16px 0 44px;gap:28px}.end{padding-bottom:48px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .lang{position:absolute;top:16px;right:26px;z-index:3;font:700 18px/1 "Alegreya Sans",sans-serif;color:var(--gold);text-decoration:none;padding:10px}.lang:hover{text-decoration:underline}
+/* telefono: stessa disposizione orizzontale del PC */
+@media(max-width:860px){
+.brand{grid-template-columns:minmax(0,35fr) minmax(0,65fr);gap:3.4vw;padding:64px 4.2vw 40px;min-height:0;min-height:min(62svh,100vw)}
+.seal{max-width:100%;max-height:70svh}
+.mail0{font-size:clamp(19px,4.9vw,38px);margin-top:0;text-underline-offset:6px;text-decoration-thickness:1.5px}
+.lang{top:8px;right:12px}
+.out div{grid-template-columns:minmax(0,37fr) minmax(0,63fr);gap:16px;padding:18px 0}
+.out dt{font-size:clamp(19px,5.3vw,36px)}.out dd{font-size:18px;line-height:1.4}
+.specs{columns:2;column-gap:20px}.specs dt{font-size:17px;overflow-wrap:break-word}.specs dd{font-size:16.5px;line-height:1.4}
+}
+@media(min-width:600px) and (max-width:860px){
+.hero,.two{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:26px}
+}
+/* riquadro della richiesta di demo */
+.ask{width:100%;margin-top:24px;border-top:1px solid var(--line);padding-top:20px}.ask[hidden]{display:none}
+.ask p{margin:0 0 10px;line-height:1.4}.ask .ad{font:500 26px/1.25 Alegreya,serif;color:#fff;overflow-wrap:anywhere;user-select:all}
+.ask label{display:block;margin:20px 0 8px;font-weight:700}
+.ask textarea{display:block;width:100%;height:232px;padding:12px 14px;border:0;border-radius:3px;background:#f4ead7;color:#231a1c;font:400 17px/1.45 "Alegreya Sans",sans-serif;resize:vertical}
+.ask button{margin-top:10px;background:transparent;color:var(--gold);border:2px solid var(--gold);border-radius:3px;font:700 17px/1.2 "Alegreya Sans",sans-serif;padding:10px 16px;cursor:pointer}
+.ask button:hover{background:var(--gold);color:#120b08}
 </style>
 </head>
 <body><a class="lang" href="/it" hreflang="it" lang="it">Italiano</a>
@@ -152,7 +172,22 @@ section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 56px);max-width:1120px;pa
 <div class="try"><div class="w hero">
 <div class="info">
 <p class="lead">Indirect prompt injection defence for banks. <span translate="no" class="notranslate">Luctator</span> checks emails and documents before they reach the bank's AI assistant.</p>
-<a class="btn" href="mailto:augusto@luctator.eu?subject=Luctator%20demo">Request a demo</a>
+<a class="btn" id="dem" aria-controls="ask" href="mailto:augusto@luctator.eu?subject=Luctator%20demo">Request a demo</a>
+<div class="ask" id="ask" hidden>
+<p>Your email app should be opening. If it does not, write to this address:</p>
+<p class="ad notranslate" id="adr" translate="no">augusto@luctator.eu</p>
+<button type="button" data-c="adr">Copy address</button>
+<label for="mes">Message ready to copy</label>
+<textarea id="mes" readonly>Good morning,
+I would like to see a demo of Luctator.
+
+Name and role:
+Bank or company:
+Preferred day and time:
+
+Thank you</textarea>
+<button type="button" data-c="mes">Copy message</button>
+</div>
 </div>
 <div class="demo" id="demo">
 <div class="sheet">
@@ -216,6 +251,15 @@ section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 56px);max-width:1120px;pa
 b.addEventListener('click',function(){var on=d.classList.toggle('on');b.setAttribute('aria-pressed',on);h.setAttribute('aria-hidden',!on);
 b.textContent=on?'Show what people see':'Show what the AI reads';
 m.textContent=on?'Blocked. The hidden instruction never reaches the AI.':'An example email, as a bank employee sees it.';});})();
+</script>
+<script>
+(function(){var a=document.getElementById('dem'),k=document.getElementById('ask');
+a.addEventListener('click',function(){k.hidden=false});
+k.querySelectorAll('button').forEach(function(b){var t=b.textContent;b.addEventListener('click',function(){
+var e=document.getElementById(b.dataset.c),v=e.value||e.textContent;
+function fine(x){b.textContent=x?'Copied':'Select and copy it by hand';setTimeout(function(){b.textContent=t},2500)}
+function vecchio(){try{var r=document.createElement('textarea');r.value=v;r.style.position='fixed';r.style.opacity=0;document.body.appendChild(r);r.select();var x=document.execCommand('copy');r.remove();fine(x)}catch(z){fine(false)}}
+if(navigator.clipboard)navigator.clipboard.writeText(v).then(function(){fine(true)},vecchio);else vecchio()})})})();
 </script>
 </body>
 </html>
