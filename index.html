@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luctator | Indirect prompt injection defence for banks</title>
+<meta name="description" content="Luctator stops instructions hidden in emails and documents before they reach a bank's AI assistant. On-premise, on CPU, with a signed audit trail.">
+<link rel="icon" href="logo_moneta.png">
+<style>
+:root{--bg:#0b0b0c;--panel:#141416;--line:#2a2618;--gold:#c9a24b;--gold2:#e6c97a;--text:#ece7da;--muted:#a39d8c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+a{color:var(--gold2)}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+header{padding:72px 0 56px;text-align:center;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at top,#1c1810 0%,var(--bg) 65%)}
+header img{width:150px;height:auto}
+h1{font-size:clamp(40px,7vw,64px);letter-spacing:.14em;margin:18px 0 6px;color:var(--gold2);font-weight:normal}
+.motto{font-style:italic;color:var(--gold);letter-spacing:.08em;margin:0 0 22px}
+.lead{font-size:clamp(18px,2.4vw,22px);max-width:720px;margin:0 auto 30px;color:var(--text)}
+.btn{display:inline-block;padding:13px 30px;border:1px solid var(--gold);color:var(--gold2);text-decoration:none;letter-spacing:.08em;font-family:Arial,Helvetica,sans-serif;font-size:14px;text-transform:uppercase}
+.btn:hover,.btn:focus{background:var(--gold);color:#0b0b0c}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-size:28px;font-weight:normal;color:var(--gold2);margin:0 0 18px}
+p{margin:0 0 14px}
+.sans{font-family:Arial,Helvetica,sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:22px}
+.card{background:var(--panel);border:1px solid var(--line);padding:22px}
+.card h3{margin:0 0 8px;font-size:18px;font-weight:normal;color:var(--gold)}
+.card p{margin:0;color:var(--muted);font-family:Arial,Helvetica,sans-serif;font-size:15px}
+.num{font-size:40px;color:var(--gold2);line-height:1.1}
+.note{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:var(--muted);margin-top:18px}
+footer{padding:36px 0 48px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="logo_moneta.png" alt="Luctator emblem" onerror="this.style.display='none'">
+    <h1>LUCTATOR</h1>
+    <p class="motto">Defensio et Providentia</p>
+    <p class="lead">Indirect prompt injection defence for banks. Luctator checks emails and documents before they reach the bank's AI assistant.</p>
+    <a class="btn" href="mailto:augusto.panfili89@gmail.com?subject=Luctator%20demo">Request a demo</a>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <h2>The problem</h2>
+    <p>Banks read text they do not control. An instruction hidden in a customer's email or PDF can be read by the bank's AI and carried out as if it came from an employee. The customer does not see it. The spam filter does not see it.</p>
+    <p class="sans" style="color:var(--muted);font-size:15px">Prompt injection is the number one risk in the OWASP Top 10 for LLM Applications.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What Luctator does</h2>
+    <p>Luctator sits in front of the bank's AI and reads every incoming document first. Each document gets one of three outcomes.</p>
+    <div class="grid">
+      <div class="card"><h3>Block</h3><p>A confirmed attack is stopped. The text never reaches the AI.</p></div>
+      <div class="card"><h3>Flag to SOC</h3><p>A doubtful case goes to a security operator, with the reasons that triggered it.</p></div>
+      <div class="card"><h3>Allow</h3><p>Clean text passes with no delay.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Built for regulated institutions</h2>
+    <div class="grid">
+      <div class="card"><h3>On-premise</h3><p>Runs inside the bank, in a container with no internet connection. No customer data leaves the institution.</p></div>
+      <div class="card"><h3>CPU only</h3><p>About 25 ms per document on CPU. No GPU and no cloud.</p></div>
+      <div class="card"><h3>Five languages</h3><p>Italian, English, Spanish, German and French.</p></div>
+      <div class="card"><h3>Signed audit trail</h3><p>Signed alerts and a chained audit log that the bank controls, ready for DORA and AI Act audits.</p></div>
+      <div class="card"><h3>Fail-closed</h3><p>Every error becomes a block. An unchecked document never reaches the AI.</p></div>
+      <div class="card"><h3>SOC console</h3><p>Operators take each case, close it with a note and export reports for the SIEM and for audits.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Preliminary results</h2>
+    <div class="grid">
+      <div class="card"><div class="num">99.2%</div><p>attacks blocked in the internal email evaluation sample</p></div>
+      <div class="card"><div class="num">2.2%</div><p>benign emails blocked in the same sample</p></div>
+      <div class="card"><div class="num">10</div><p>systems compared in the internal benchmark</p></div>
+    </div>
+    <p class="note">Development results from an internal benchmark, not an independent verification. The final test on new data is still to be run.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>About</h2>
+    <p>Luctator is designed and built by Augusto Panfili, AI security researcher, based in Italy. The project is at pre-seed stage and is looking for a first paid pilot with a European bank.</p>
+    <p><a class="btn" style="text-transform:none;letter-spacing:.02em;font-size:16px" href="mailto:augusto.panfili89@gmail.com?subject=Luctator">augusto.panfili89@gmail.com</a></p>
+    <p class="sans" style="font-size:15px">LinkedIn: <a href="https://www.linkedin.com/in/augusto-panfili-9a523925a">linkedin.com/in/augusto-panfili-9a523925a</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Luctator · Augusto Panfili · Italy · 2026</div>
+</footer>
+</body>
+</html>
