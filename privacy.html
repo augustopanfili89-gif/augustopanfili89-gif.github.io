@@ -2,6 +2,8 @@
 <html lang="en" translate="no">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Luctator | Privacy notice</title>
 <meta name="description" content="How the data of people who visit luctator.eu or write to Luctator is handled.">
@@ -123,22 +125,33 @@ section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 56px);max-width:1120px;pa
 .pv h2{font-size:24px;margin:34px 0 8px}.pv p,.pv li{margin:0 0 12px;max-width:42em}.pv ul{margin:0;padding-left:22px}.pv a{text-decoration-color:var(--gold);text-underline-offset:4px;overflow-wrap:anywhere}
 .pv .back{display:inline-block;margin-top:26px;color:var(--gold);font-weight:700}
 @media(max-width:860px){.pv{padding:70px 0 44px}.pv>.w{width:calc(100% - 32px);padding:30px 22px}}
+/* tendina della lingua, unica cosa cliccabile */
+.lang{position:absolute;top:14px;right:24px;z-index:5;padding:0;font:700 18px/1.2 "Alegreya Sans",sans-serif;color:var(--gold)}.lang:hover{text-decoration:none}
+.lang summary{list-style:none;cursor:pointer;padding:9px 14px;background:rgba(14,8,6,.8);box-shadow:0 0 0 1px #b8873a}.lang summary::-webkit-details-marker{display:none}
+.lang summary::after{content:"";display:inline-block;margin-left:10px;vertical-align:3px;border:5px solid transparent;border-top-color:currentColor;border-bottom:0}
+.lang[open] summary::after{transform:rotate(180deg)}
+.lang div{position:absolute;right:0;top:100%;margin-top:3px;min-width:170px;background:#120b08;box-shadow:0 0 0 1px #b8873a,0 12px 28px rgba(0,0,0,.5)}
+.lang a{display:block;padding:11px 16px;color:#fbf3e6;text-decoration:none;white-space:nowrap}.lang a:hover,.lang a[aria-current]{color:var(--gold)}.lang div a:nth-of-type(3){border-top:1px solid var(--line)}
+.sheet{overflow:hidden;overflow:clip}.hid i{right:6px}
+.mail0,.end .mail{text-decoration:none;user-select:all;cursor:text}
+.end .mail{display:inline-block}.verdict{min-height:96px}.safe{pointer-events:none}
+@media(max-width:860px){.lang{top:10px;right:12px;font-size:17px}.verdict{min-height:118px}}
 </style>
 </head>
-<body><a class="lang" href="/privacy-it" hreflang="it" lang="it">Italiano</a>
+<body><details class="lang"><summary aria-label="Language and pages">English</summary><div><a href="/privacy" hreflang="en" lang="en" aria-current="page">English</a><a href="/privacy-it" hreflang="it" lang="it">Italiano</a><a href="/">Home</a><a href="/legal">Legal notice</a></div></details>
 <main class="pv"><div class="w">
 <h1>Privacy notice</h1>
-<p>Under Article 13 of Regulation (EU) 2016/679 (GDPR). Last updated 22 December 2026.</p>
+<p>Under Article 13 of Regulation (EU) 2016/679 (GDPR). Last updated 23 December 2026.</p>
 <h2>Who handles your data</h2>
-<p>The data controller is <span translate="no" class="notranslate">Augusto Panfili</span>, <span translate="no" class="notranslate">Amaseno</span> (Frosinone), Italy. For any request: <a href="mailto:augusto@luctator.eu?subject=Privacy"><span translate="no" class="notranslate">augusto@luctator.eu</span></a>.</p>
+<p>The data controller is <span translate="no" class="notranslate">Augusto Panfili</span>, <span translate="no" class="notranslate">Amaseno</span> (Frosinone), Italy. For any request: <span translate="no" class="notranslate">augusto@luctator.eu</span>.</p>
 <h2>What data, and why</h2>
 <ul>
 <li><strong>If you email me:</strong> your address, your name and what you write. I use them only to reply and to arrange the demo or pilot you ask for. The legal basis is taking steps at your request before a contract (Art. 6(1)(b)) or, for other messages, my legitimate interest in answering people who write to me (Art. 6(1)(f)).</li>
-<li><strong>If you visit the site:</strong> the site is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security purposes (<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub documentation</a>). The legal basis is the legitimate interest in keeping the site secure (Art. 6(1)(f)). I do not receive this data.</li>
+<li><strong>If you visit the site:</strong> the site is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security purposes (GitHub documentation: docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). The legal basis is the legitimate interest in keeping the site secure (Art. 6(1)(f)). I do not receive this data.</li>
 </ul>
 <p>Writing to me is your choice. Without your email address I cannot reply.</p>
 <h2>Cookies and tracking</h2>
-<p>This site uses no cookies, analytics or tracking tools. If you choose the English version, your browser remembers the language on your device. That information is not sent to anyone.</p>
+<p>This site uses no cookies, analytics or tracking tools.</p>
 <h2>Who may receive the data</h2>
 <ul>
 <li><strong>GitHub</strong> (GitHub B.V. and GitHub, Inc.), to host the site.</li>
@@ -147,13 +160,12 @@ section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 56px);max-width:1120px;pa
 </ul>
 <p>I do not sell data or use it to send advertising.</p>
 <h2>Data outside the European Union</h2>
-<p>Some of these providers may process data in the United States. GitHub states that it complies with the EU-U.S. Data Privacy Framework and uses the European Commission's standard contractual clauses (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>). For information on the other providers' safeguards, write to me.</p>
+<p>Some of these providers may process data in the United States. GitHub states that it complies with the EU-U.S. Data Privacy Framework and uses the European Commission's standard contractual clauses (GitHub privacy statement: docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). For information on the other providers' safeguards, write to me.</p>
 <h2>How long</h2>
 <p>I keep emails for as long as needed to handle your request and any follow-up, then delete them, unless the law requires otherwise. GitHub sets the retention period for IP addresses.</p>
 <h2>Your rights</h2>
-<p>You can ask me to access, correct, delete or restrict your data, or to receive it in a readable format, and you can object to its use. Write to <a href="mailto:augusto@luctator.eu?subject=Privacy"><span translate="no" class="notranslate">augusto@luctator.eu</span></a>. You can also lodge a complaint with the <a href="https://www.garanteprivacy.it">Italian Data Protection Authority</a> or the authority in your country.</p>
+<p>You can ask me to access, correct, delete or restrict your data, or to receive it in a readable format, and you can object to its use. Write to <span translate="no" class="notranslate">augusto@luctator.eu</span>. You can also lodge a complaint with the Italian Data Protection Authority (garanteprivacy.it) or the authority in your country.</p>
 <p>I make no decisions based solely on automated processing, and I do no profiling.</p>
-<a class="back" href="/?lang=en">Back to the site</a>
 <p style="margin:26px 0 0;font-size:16px">© 2026 <span translate="no" class="notranslate">Augusto Panfili</span>. All rights reserved.</p>
 </div></main>
 </body>

@@ -2,6 +2,8 @@
 <html lang="it" translate="no">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Luctator | Note legali</title>
 <meta name="description" content="Proprietà intellettuale e riservatezza di Luctator.">
@@ -123,12 +125,34 @@ section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 56px);max-width:1120px;pa
 .pv h2{font-size:24px;margin:34px 0 8px}.pv p,.pv li{margin:0 0 12px;max-width:42em}.pv ul{margin:0;padding-left:22px}.pv a{text-decoration-color:var(--gold);text-underline-offset:4px;overflow-wrap:anywhere}
 .pv .back{display:inline-block;margin-top:26px;color:var(--gold);font-weight:700}
 @media(max-width:860px){.pv{padding:70px 0 44px}.pv>.w{width:calc(100% - 32px);padding:30px 22px}}
+/* tendina della lingua, unica cosa cliccabile */
+.lang{position:absolute;top:14px;right:24px;z-index:5;padding:0;font:700 18px/1.2 "Alegreya Sans",sans-serif;color:var(--gold)}.lang:hover{text-decoration:none}
+.lang summary{list-style:none;cursor:pointer;padding:9px 14px;background:rgba(14,8,6,.8);box-shadow:0 0 0 1px #b8873a}.lang summary::-webkit-details-marker{display:none}
+.lang summary::after{content:"";display:inline-block;margin-left:10px;vertical-align:3px;border:5px solid transparent;border-top-color:currentColor;border-bottom:0}
+.lang[open] summary::after{transform:rotate(180deg)}
+.lang div{position:absolute;right:0;top:100%;margin-top:3px;min-width:170px;background:#120b08;box-shadow:0 0 0 1px #b8873a,0 12px 28px rgba(0,0,0,.5)}
+.lang a{display:block;padding:11px 16px;color:#fbf3e6;text-decoration:none;white-space:nowrap}.lang a:hover,.lang a[aria-current]{color:var(--gold)}.lang div a:nth-of-type(3){border-top:1px solid var(--line)}
+.sheet{overflow:hidden;overflow:clip}.hid i{right:6px}
+.mail0,.end .mail{text-decoration:none;user-select:all;cursor:text}
+.end .mail{display:inline-block}.verdict{min-height:96px}.safe{pointer-events:none}
+@media(max-width:860px){.lang{top:10px;right:12px;font-size:17px}.verdict{min-height:118px}}
 </style>
 </head>
-<body><a class="lang" href="/legal" hreflang="en" lang="en">English</a>
+<body><details class="lang"><summary aria-label="Lingua e pagine">Italiano</summary><div><a href="/legal" hreflang="en" lang="en">English</a><a href="/note-legali" hreflang="it" lang="it" aria-current="page">Italiano</a><a href="/it">Home</a><a href="/privacy-it">Privacy</a></div></details>
 <main class="pv"><div class="w">
 <h1>Note legali</h1>
-<p>Proprietà intellettuale e riservatezza. Aggiornate il 22 dicembre 2026.</p>
+<p>Sicurezza, proprietà intellettuale e riservatezza. Aggiornate il 23 dicembre 2026.</p>
+<h2 id="esempio">Sicurezza del sito e email di esempio</h2>
+<p>L'email mostrata nella pagina iniziale è finta. È stata inventata per far capire che cos'è la prompt injection indiretta. Il cliente, la fattura e la richiesta di cambiare l'IBAN non riguardano persone, aziende o banche reali.</p>
+<p>L'esempio va avanti da solo e cambia solo il testo che vedi nel riquadro. Non invia messaggi, non scarica file, non installa programmi e non avvia pagamenti. Nel sito non ci sono pulsanti né indirizzi da cliccare: solo il menu in alto, per cambiare lingua o pagina.</p>
+<p>Questo sito non chiede password, codici di accesso, dati bancari, carte di pagamento o denaro. Se ricevi una richiesta di questo tipo a nome di <span translate="no" class="notranslate">Luctator</span>, non rispondere e segnalala a <span translate="no" class="notranslate">augusto@luctator.eu</span>.</p>
+<p>L'esempio mostra un tentativo di frode per insegnare a riconoscerlo, non per metterlo in atto. Il sito non compie nessuna di queste condotte, che sono reati previsti dal codice penale italiano:</p>
+<ul>
+<li>articolo 640, truffa;</li>
+<li>articolo 640-ter, frode informatica;</li>
+<li>articolo 615-ter, accesso abusivo a un sistema informatico o telematico;</li>
+<li>articolo 635-quater.1, detenzione, diffusione e installazione abusiva di programmi diretti a danneggiare o interrompere un sistema informatico.</li>
+</ul>
 <h2>Diritti d'autore</h2>
 <p>© 2026 <span translate="no" class="notranslate">Augusto Panfili</span>. Tutti i diritti riservati. I testi e la grafica di questo sito e il software <span translate="no" class="notranslate">Luctator</span> sono protetti dalla legge sul diritto d'autore (legge 22 aprile 1941, n. 633; per il software, articoli 2, n. 8, e 64-bis e seguenti). I caratteri tipografici appartengono ai rispettivi autori.</p>
 <p>Senza un'autorizzazione scritta non è consentito copiare, modificare, distribuire o usare a fini commerciali questi contenuti, salvo quanto permesso dalla legge.</p>
@@ -140,8 +164,7 @@ section>.w,.res>.w,.about>.w,.end>.w{width:calc(100% - 56px);max-width:1120px;pa
 <h2>Nessuna licenza</h2>
 <p>Visitare questo sito, chiedere una demo o ricevere informazioni non trasferisce alcun diritto né concede alcuna licenza su <span translate="no" class="notranslate">Luctator</span>.</p>
 <h2>Contatti</h2>
-<p>Per autorizzazioni o segnalazioni: <a href="mailto:augusto@luctator.eu?subject=Legal"><span translate="no" class="notranslate">augusto@luctator.eu</span></a>.</p>
-<a class="back" href="/it">Torna al sito</a>
+<p>Per autorizzazioni o segnalazioni: <span translate="no" class="notranslate">augusto@luctator.eu</span>.</p>
 </div></main>
 </body>
 </html>
