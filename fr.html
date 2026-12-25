@@ -242,6 +242,7 @@ section>.w::before,.res>.w::before,.about>.w::before,.end>.w::before,.info::befo
 .nb{white-space:nowrap}
 .num dd{word-spacing:-.18em}.num div:first-child dd{font-size:clamp(76px,10vw,128px)}
 @media(max-width:860px){.num div:first-child dd{font-size:clamp(68px,23vw,130px)}}
+.ap{margin:0 .06em 0 .02em}
 .demo{grid-template-areas:"h s" "p s" "p n"}
 .pal{grid-area:n;display:flex;justify-content:center;align-items:center;margin-top:12px;color:#fff;font-size:18px}
 .pal button{width:44px;height:44px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
@@ -275,10 +276,10 @@ section>.w::before,.res>.w::before,.about>.w::before,.end>.w::before,.info::befo
 </div>
 <div class="try"><div class="w hero">
 <div class="info">
-<p class="lead">Défense contre l'injection de prompt indirecte pour les banques. <span translate="no" class="notranslate">Luctator</span> contrôle les <span class="nb">e-mails</span> et les documents avant qu'ils n'arrivent à l'assistant IA de la banque.</p>
+<p class="lead">Défense contre l<span class="ap">'</span>injection de prompt indirecte pour les banques. <span translate="no" class="notranslate">Luctator</span> contrôle les <span class="nb">e-mails</span> et les documents avant qu<span class="ap">'</span>ils n<span class="ap">'</span>arrivent à l<span class="ap">'</span>assistant IA de la banque.</p>
 </div>
 <div class="demo on fin" id="demo">
-<div class="dh"><h2>Simulation d'une attaque</h2><p>Une instruction cachée dans une facture tente de détourner un paiement. La séquence se lance toute seule.</p></div>
+<div class="dh"><h2>Simulation d<span class="ap">'</span>une attaque</h2><p>Une instruction cachée dans une facture tente de détourner un paiement. La séquence se lance toute seule.</p></div>
 <div class="sheet">
 <dl><dt>De :</dt><dd>Un client</dd><dt>Objet :</dt><dd>Facture de novembre</dd></dl>
 <p>Bonjour, veuillez trouver ci-joint la facture de novembre. Le paiement est à 30 jours.</p>
@@ -295,12 +296,12 @@ section>.w::before,.res>.w::before,.about>.w::before,.end>.w::before,.info::befo
 </div></div>
 <main>
 <section><div class="w two">
-<h2>Les banques lisent des textes qu'elles ne contrôlent pas</h2>
+<h2>Les banques lisent des textes qu<span class="ap">'</span>elles ne contrôlent pas</h2>
 <div><p class="big">Une instruction cachée dans l'<span class="nb">e-mail</span> ou le PDF d'un client peut être lue par l'IA de la banque et exécutée comme si elle venait d'un employé. Le client ne la voit pas. Le filtre antispam ne la voit pas.</p>
 <p>L'injection de prompt est le risque numéro un de l'OWASP Top 10 pour les applications LLM.</p></div>
 </div></section>
 <section><div class="w">
-<div class="two"><h2>Chaque document reçoit l'une de trois réponses</h2><p><span translate="no" class="notranslate">Luctator</span> se place devant l'IA de la banque et lit en premier chaque document entrant.</p></div>
+<div class="two"><h2>Chaque document reçoit l<span class="ap">'</span>une de trois réponses</h2><p><span translate="no" class="notranslate">Luctator</span> se place devant l'IA de la banque et lit en premier chaque document entrant.</p></div>
 <dl class="out">
 <div><dt class="r">Bloquer</dt><dd>Une attaque confirmée est arrêtée. Le texte n'arrive jamais à l'IA.</dd></div>
 <div><dt class="y">Signaler au SOC</dt><dd>Un cas douteux est transmis à un opérateur de sécurité, avec les motifs du signalement.</dd></div>
